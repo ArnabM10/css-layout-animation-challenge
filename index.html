@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic document setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout & Animation Challenge</title>
+    <meta name="description" content="A single-page showcase of Flexbox, CSS Grid and CSS animation techniques.">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>◆</text></svg>">
+    <!-- Link to the external stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ============================================================
+       HEADER: site title + in-page navigation
+       ============================================================ -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand">
+                <span class="brand-mark" aria-hidden="true">◆</span>
+                CSS Challenge
+            </a>
+
+            <nav class="main-nav" aria-label="Challenge sections">
+                <ul>
+                    <li><a href="#flexbox">1 · Flexbox</a></li>
+                    <li><a href="#grid">2 · Grid</a></li>
+                    <li><a href="#animation">3 · Animation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ============================================================
+         INTRO / HERO
+         ============================================================ -->
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Frontend practice</p>
+                <h1>CSS Layout &amp; Animation Challenge</h1>
+                <p class="hero-lead">
+                    Three focused tasks, no JavaScript and no frameworks: just semantic HTML
+                    and modern CSS.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         SECTION 1: FLEXBOX LAYOUT TASK
+         ============================================================ -->
+        <section id="flexbox" class="section">
+            <div class="container">
+                <header class="section-head">
+                    <span class="section-number">01</span>
+                    <h2>Flexbox Layout Task</h2>
+                    <p>Three flexible cards in a row that stack vertically on screens narrower than 768px.</p>
+                </header>
+
+                <div class="flex-row">
+                    <article class="flex-card">
+                        <div class="avatar" aria-hidden="true">🚀</div>
+                        <h3>Fast Delivery</h3>
+                        <p>Projects shipped ahead of schedule with clean, maintainable code that the whole team can
+                            build on.</p>
+                    </article>
+
+                    <article class="flex-card">
+                        <div class="avatar avatar--teal" aria-hidden="true">💬</div>
+                        <h3>Clear Communication</h3>
+                        <p>Regular updates and honest feedback made the entire process smooth, predictable and
+                            stress-free.</p>
+                    </article>
+
+                    <article class="flex-card">
+                        <div class="avatar avatar--amber" aria-hidden="true">⭐</div>
+                        <h3>Quality Craft</h3>
+                        <p>Every detail was polished, from pixel-perfect layouts to thoughtful, subtle interactions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         SECTION 2: CSS GRID LAYOUT TASK
+         ============================================================ -->
+        <section id="grid" class="section section--alt">
+            <div class="container">
+                <header class="section-head">
+                    <span class="section-number">02</span>
+                    <h2>CSS Grid Layout Task</h2>
+                    <p>Six dashboard cards that reflow automatically using <code>repeat()</code> and
+                        <code>minmax()</code>.
+                    </p>
+                </header>
+
+                <div class="grid-showcase">
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">📈</span>
+                        <h3>Revenue</h3>
+                        <p class="metric">$48.2k</p>
+                        <p class="grid-text">Up 12% compared with last month.</p>
+                    </article>
+
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">👥</span>
+                        <h3>Active Users</h3>
+                        <p class="metric">9,481</p>
+                        <p class="grid-text">Steady growth across all regions.</p>
+                    </article>
+
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">🛒</span>
+                        <h3>Orders</h3>
+                        <p class="metric">1,236</p>
+                        <p class="grid-text">Average of 41 new orders per day.</p>
+                    </article>
+
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">⏱️</span>
+                        <h3>Avg. Session</h3>
+                        <p class="metric">4m 32s</p>
+                        <p class="grid-text">Engagement time is trending upward.</p>
+                    </article>
+
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">🎯</span>
+                        <h3>Conversion</h3>
+                        <p class="metric">3.8%</p>
+                        <p class="grid-text">Checkout improvements are paying off.</p>
+                    </article>
+
+                    <article class="grid-card">
+                        <span class="grid-icon" aria-hidden="true">💡</span>
+                        <h3>Satisfaction</h3>
+                        <p class="metric">96%</p>
+                        <p class="grid-text">Based on 2,100 verified responses.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+     SECTION 3: CSS ANIMATION TASK
+     ============================================================ -->
+        <section id="animation" class="section">
+            <div class="container">
+                <header class="section-head">
+                    <span class="section-number">03</span>
+                    <h2>CSS Animation Task</h2>
+                    <p>Five subtle effects built with <code>transition</code>, <code>transform</code> and
+                        <code>@keyframes</code>.
+                    </p>
+                </header>
+
+                <!-- Dedicated showcase box that holds all 5 demos -->
+                <div class="anim-showcase">
+
+                    <!-- Demo 1: button hover animation (background fill) -->
+                    <article class="demo">
+                        <h3 class="demo-label">Button Hover Animation</h3>
+                        <div class="demo-stage">
+                            <a href="#animation" class="fill-btn"><span>Hover me</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Demo 2: loading spinner -->
+                    <article class="demo">
+                        <h3 class="demo-label">Loading Spinner</h3>
+                        <div class="demo-stage">
+                            <div class="spinner" role="status" aria-label="Loading"></div>
+                        </div>
+                    </article>
+
+                    <!-- Demo 3: fade-in content reveal (loops so it is always visible) -->
+                    <article class="demo">
+                        <h3 class="demo-label">Fade-in Content Reveal</h3>
+                        <div class="demo-stage">
+                            <div class="reveal">
+                                <span class="reveal-line reveal-line--title"></span>
+                                <span class="reveal-line"></span>
+                                <span class="reveal-line reveal-line--short"></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Demo 4: card lift effect -->
+                    <article class="demo">
+                        <h3 class="demo-label">Card Lift Effect</h3>
+                        <div class="demo-stage">
+                            <div class="glow-card">
+                                <strong>Hover me</strong>
+                                <span>I lift up and glow.</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Demo 5: animated underline navigation link -->
+                    <article class="demo">
+                        <h3 class="demo-label">Animated Underline Nav Link</h3>
+                        <div class="demo-stage">
+                            <nav aria-label="Underline demo">
+                                <ul class="demo-nav">
+                                    <li><a href="#animation" class="underline-link">Home</a></li>
+                                    <li><a href="#animation" class="underline-link">About</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 CSS Layout &amp; Animation Challenge. Built with HTML5 &amp; CSS3 only.</p>
+            <a href="#top" class="footer-link">Back to top ↑</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
